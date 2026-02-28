@@ -1,0 +1,68 @@
+#include <stdio.h>
+
+int main() {
+
+    /* ==========================================
+       SIMULAÇÃO DE MOVIMENTOS DE PEÇAS DE XADREZ
+       Peças: Torre, Bispo e Rainha
+       Estruturas utilizadas:
+       - Torre  -> for
+       - Bispo  -> while
+       - Rainha -> do-while
+       ========================================== */
+
+
+    /* ============================
+       MOVIMENTO DA TORRE (for)
+       Move 5 casas para a direita
+       ============================ */
+
+    int casasTorre = 5;
+    int i;
+
+    printf("=== Movimento da Torre ===\n");
+
+    for (i = 1; i <= casasTorre; i++) {
+        printf("Direita\n");
+    }
+
+    printf("\n");
+
+
+    /* ============================
+       MOVIMENTO DO BISPO (while)
+       Move 5 casas na diagonal
+       (Cima Direita)
+       ============================ */
+
+    int casasBispo = 5;
+    int contadorBispo = 1;
+
+    printf("=== Movimento do Bispo ===\n");
+
+    while (contadorBispo <= casasBispo) {
+        printf("Cima Direita\n");
+        contadorBispo++;
+    }
+
+    printf("\n");
+
+
+    /* ============================
+       MOVIMENTO DA RAINHA (do-while)
+       Move 8 casas para a esquerda
+       ============================ */
+
+    int casasRainha = 8;
+    int contadorRainha = 1;
+
+    printf("=== Movimento da Rainha ===\n");
+
+    do {
+        printf("Esquerda\n");
+        contadorRainha++;
+    } while (contadorRainha <= casasRainha);
+
+
+    return 0;
+}
